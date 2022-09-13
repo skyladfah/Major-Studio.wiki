@@ -1,4 +1,4 @@
-1)
+### 1) Number of seats held by woman in the US national parliaments from 2000-2022 (number)
 ![Concept 1](https://user-images.githubusercontent.com/26165278/189998422-53599875-1367-4fb9-b038-f69b4479024b.jpg)
 
 This pictogram chart represents the number of seats held by women in the US national parliament from 2000 to 2022, measuring in numbers. 
@@ -7,7 +7,7 @@ The concept is to display the total seats available in the US national parliamen
 
 In 2022, there are 435 seats available in the US parliament. However, the question is what’s about the other years such as 10 years ago, were there 435 seats back then? How regularly do seat numbers change over time. 
 
-2) 
+### 2) Beach litter originating from national land-based sources that ends in ocean in 2021 (tonnes)
 ![Concept 2](https://user-images.githubusercontent.com/26165278/189998527-1a221a8e-c006-4e23-9a0f-e6e12785d3d8.jpg)
 
 This bubble map demonstrates the amount of beach litter originating from national land-based sources that ends in the ocean in 2021, measuring in Tonnes.
@@ -16,7 +16,7 @@ The concept is to initially group the data into 6 continents; Asia, Europe, Sout
 
 It is interesting to think about the bubble size, especially, with the map can be zoom-in and out. How can we make the bubble size synchronise with it own data, as well as other bubbles’ data? 
 
-3)
+### 3) Food waste in 2019 in America, China and Japan (tonnes)
 ![Concept 3](https://user-images.githubusercontent.com/26165278/189998573-ae8c7b9a-1b97-42f9-8f6d-9300c9b8d24b.jpg)
 
 This stack bar graph represents food waste in 2019 in the world leading countries, including America, China and Japan. The data is measured in tonnes, focusing on retail, house hold an out-of consumption food waste. 
