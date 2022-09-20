@@ -1,5 +1,7 @@
 https://user-images.githubusercontent.com/26165278/191165769-d166a3cc-d994-48e7-adb2-958291359ece.mp4
 
+[1998-2022.pdf](https://github.com/skyladfah/Major-Studio/files/9609533/1998-2022.pdf)
+
 ![1998](https://user-images.githubusercontent.com/26165278/191165788-43f80b62-9291-43b2-9bb2-abad8ef2ab9f.jpg)
 
 ![2002](https://user-images.githubusercontent.com/26165278/191165795-e71d2a62-818e-45e7-9326-a949180c6d5f.jpg)
