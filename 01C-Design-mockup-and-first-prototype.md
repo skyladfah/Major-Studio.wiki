@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/26165278/191165769-d166a3cc-d994-48e7-adb2-958291359ece.mp4
+## Design Mockup
 
 [1998-2022.pdf](https://github.com/skyladfah/Major-Studio/files/9609533/1998-2022.pdf)
 
@@ -16,4 +16,13 @@ https://user-images.githubusercontent.com/26165278/191165769-d166a3cc-d994-48e7-
 
 ![2022](https://user-images.githubusercontent.com/26165278/191165839-27c30837-805b-4926-b680-f3b1635dd964.jpg)
 
+### Interaction Mockup
+https://user-images.githubusercontent.com/26165278/191165769-d166a3cc-d994-48e7-adb2-958291359ece.mp4
 
+## Code Prototype
+1) Static element	Add the graph title "Numbers of seats held by woman in the US national parliaments (numbers)" in the top center 
+2)	Static element	Add the labels of women and men
+3) 	Static element	Add the seating plan template and make sure that the seats are in men colour
+4) 	Animated element	"Link the year with its number of men, number of women, women dot and the president together
+For example, 
+1998, 384 men, 51 woman, 51 woman dots, Bill Clinton"
